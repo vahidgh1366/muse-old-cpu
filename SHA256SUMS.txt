@@ -1,0 +1,3 @@
+5e1f2a6c57aa2f9ea42af3eca4df50ca750168eb41c3c27a1ad88df8d919a547  muse-windows-old-cpu.zip
+71ffd1edd2eee9765939f36eba9e19045bb942b35019d85beab217b1b95d49f1  Muse-Setup.exe
+54aa6111a3e3d845e3d5d02d617337b208e0d1979af35d0cfb6de8b0e2625a5b  muse-ubuntu-1.1.4-x86_64
