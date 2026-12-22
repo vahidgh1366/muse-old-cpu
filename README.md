@@ -1,6 +1,8 @@
 <p align="center"><img src="assets/muse-icon.svg" alt="Official Muse icon by Meta" width="96" height="96"></p>
 
-# Muse برای سیستم‌های قدیمی | Muse for Old Systems
+# دانلود Muse برای سیستم قدیمی | Muse Download for Old CPU — Windows & Linux
+
+**Muse for old computers:** دانلود و نصب Muse روی Windows و Linux/Ubuntu برای پردازنده‌های قدیمی بدون AVX؛ نسخه سبک و متن‌باز برای سیستم‌هایی که برنامه رسمی روی آن‌ها اجرا نمی‌شود. Download the unofficial Muse old-CPU build for Windows or Linux, install with PowerShell or Bash, and use Muse on older x86-64 processors without AVX.
 
 > **ساخت غیررسمی سازگاری برای سیستم‌های قدیمی**  
 > این پروژه برنامه رسمی Meta نیست، به Meta وابسته نیست و Meta آن را تأیید یا پشتیبانی نمی‌کند. **Muse** و **Meta** نام‌ها و علامت‌های تجاری متعلق به Meta هستند. این ریپو فقط پوسته‌های سبک و متن‌باز مستقلی ارائه می‌کند که وب‌سایت Muse را در پنجره‌ای جدا باز می‌کنند تا روی پردازنده‌های قدیمی که برنامه رسمی روی آن‌ها اجرا نمی‌شود یا بسته می‌شود، قابل استفاده باشد.
@@ -14,7 +16,7 @@
 
 The official app can close on some older processors, including the AMD Phenom X3 8450, because newer CPU instructions are unavailable. These builds use the operating system's lightweight web engine, target baseline x86-64 instructions, and avoid heavy Electron and AVX requirements.
 
-## Windows
+## دانلود و نصب Muse در Windows | Download Muse for Windows (Old CPU)
 
 - نسخه سبک مستقل با WebView2 خود ویندوز؛ میان‌بر مرورگر نیست.
 - آیکن دسکتاپ و Start، حذف از Windows Settings و پیروی از Windows Proxy Settings.
@@ -32,7 +34,7 @@ irm https://raw.githubusercontent.com/vahidgh1366/muse-old-cpu/main/windows/inst
 - Desktop/Start icons, uninstall through Windows Settings, and Windows system-proxy support.
 - Downloads: [Muse-Setup.exe](https://github.com/vahidgh1366/muse-old-cpu/releases/latest/download/Muse-Setup.exe) and [muse-windows-old-cpu.zip](https://github.com/vahidgh1366/muse-old-cpu/releases/latest/download/muse-windows-old-cpu.zip)
 
-## Linux / Ubuntu
+## دانلود و نصب Muse در Linux/Ubuntu | Download Muse for Linux (Old CPU)
 
 نسخه GTK3 + WebKitGTK با دستورالعمل پایه x86-64 و بدون AVX. دانلود مستقیم از GitHub Releases: [muse-ubuntu-1.1.4-x86_64](https://github.com/vahidgh1366/muse-old-cpu/releases/latest/download/muse-ubuntu-1.1.4-x86_64) یا [muse-linux-old-cpu.tar.gz](https://github.com/vahidgh1366/muse-old-cpu/releases/latest/download/muse-linux-old-cpu.tar.gz)
 
@@ -69,3 +71,9 @@ GTK3 + WebKitGTK build using baseline x86-64 instructions without AVX. The curre
 سورس پوسته‌های این ریپو تحت مجوز MIT در [`LICENSE`](LICENSE) منتشر شده است. این مجوز هیچ حقی نسبت به نام، علامت تجاری، سرویس یا محتوای Muse و Meta ایجاد نمی‌کند. جزئیات در [`NOTICE.md`](NOTICE.md).
 
 The shell source in this repository is released under the MIT License in [`LICENSE`](LICENSE). That license grants no rights to the Muse or Meta names, trademarks, service, or content. See [`NOTICE.md`](NOTICE.md).
+
+
+## پروژه و سازنده | Project
+
+- [Muse برای سیستم‌های قدیمی در نمونه‌کارهای وحید غیبی](https://vahidgheiby.ir/portfolio/muse-old-cpu/)
+- [GitHub Releases — دانلود آخرین نسخه](https://github.com/vahidgh1366/muse-old-cpu/releases/latest)
