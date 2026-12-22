@@ -1,3 +1,4 @@
-5e1f2a6c57aa2f9ea42af3eca4df50ca750168eb41c3c27a1ad88df8d919a547  muse-windows-old-cpu.zip
-71ffd1edd2eee9765939f36eba9e19045bb942b35019d85beab217b1b95d49f1  Muse-Setup.exe
-54aa6111a3e3d845e3d5d02d617337b208e0d1979af35d0cfb6de8b0e2625a5b  muse-ubuntu-1.1.4-x86_64
+854386de0a0e15ae1535595ef1b63d4b42d85305106330389fe085e2cd74d9ef  Muse-Setup.exe
+41691fda638ef9d1987731e13ce6886a39a6fc3fd9c34ba215d6125b14bf71b1  muse-windows-old-cpu.zip
+89092c67c9cee9df9b5f3740ab0271ff0b2bb3155bb28aa1b657ea7cd287e02e  muse-ubuntu-1.1.4-x86_64
+594fc2e51a387cf951373b0adf6c480d208377d476debdcf2baafbf5ffb46afa  muse-linux-old-cpu.tar.gz
