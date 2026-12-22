@@ -18,17 +18,25 @@ The official app can close on some older processors, including the AMD Phenom X3
 
 - نسخه سبک مستقل با WebView2 خود ویندوز؛ میان‌بر مرورگر نیست.
 - آیکن دسکتاپ و Start، حذف از Windows Settings و پیروی از Windows Proxy Settings.
-- دانلود فعلی: [muse-windows-old-cpu.zip](https://downloads.vahidgheiby.cv/muse-windows-old-cpu.zip)
-- فایل `Muse-Setup.exe` داخل ZIP را اجرا کنید. چون نصب‌کننده امضای تجاری ندارد، SmartScreen ممکن است هشدار بدهد: **More info ← Run anyway**.
+- دانلود از GitHub Releases: [Muse-Setup.exe](https://github.com/vahidgh1366/muse-old-cpu/releases/latest/download/Muse-Setup.exe) یا [muse-windows-old-cpu.zip](https://github.com/vahidgh1366/muse-old-cpu/releases/latest/download/muse-windows-old-cpu.zip)
+- نصب با PowerShell:
+
+```powershell
+irm https://raw.githubusercontent.com/vahidgh1366/muse-old-cpu/main/windows/install.ps1 | iex
+```
+
+- چون نصب‌کننده امضای تجاری ندارد، SmartScreen ممکن است هشدار بدهد: **More info ← Run anyway**.
 - سورس: [`windows/`](windows/) و راهنمای فارسی: [`windows/guide-fa.txt`](windows/guide-fa.txt)
 
 - Independent lightweight WebView2 window, not a browser shortcut.
 - Desktop/Start icons, uninstall through Windows Settings, and Windows system-proxy support.
-- Current download: [muse-windows-old-cpu.zip](https://downloads.vahidgheiby.cv/muse-windows-old-cpu.zip)
+- Downloads: [Muse-Setup.exe](https://github.com/vahidgh1366/muse-old-cpu/releases/latest/download/Muse-Setup.exe) and [muse-windows-old-cpu.zip](https://github.com/vahidgh1366/muse-old-cpu/releases/latest/download/muse-windows-old-cpu.zip)
 
 ## Linux / Ubuntu
 
-نسخه GTK3 + WebKitGTK با دستورالعمل پایه x86-64 و بدون AVX. پس از انتشار این ریپو، نصب یک‌خطی:
+نسخه GTK3 + WebKitGTK با دستورالعمل پایه x86-64 و بدون AVX. دانلود مستقیم از GitHub Releases: [muse-ubuntu-1.1.4-x86_64](https://github.com/vahidgh1366/muse-old-cpu/releases/latest/download/muse-ubuntu-1.1.4-x86_64) یا [muse-linux-old-cpu.tar.gz](https://github.com/vahidgh1366/muse-old-cpu/releases/latest/download/muse-linux-old-cpu.tar.gz)
+
+نصب یک‌خطی در Ubuntu/Debian:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/vahidgh1366/muse-old-cpu/main/linux/install.sh | bash

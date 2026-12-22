@@ -19,3 +19,17 @@ Unofficial lightweight Muse compatibility builds for old systems:
 - Linux/Ubuntu: independent GTK3/WebKitGTK window built for baseline x86-64 without AVX.
 - Purpose: systems where the official app cannot run on an older CPU.
 - This is not an official Meta project; Muse and Meta are Meta trademarks.
+
+## نصب | Install
+
+Windows PowerShell:
+
+```powershell
+irm https://raw.githubusercontent.com/vahidgh1366/muse-old-cpu/main/windows/install.ps1 | iex
+```
+
+Linux / Ubuntu:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/vahidgh1366/muse-old-cpu/main/linux/install.sh | bash
+```
